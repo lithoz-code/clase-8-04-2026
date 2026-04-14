@@ -1,0 +1,11 @@
+.banner-page{
+    background-image: url(https://imgs.search.brave.com/Qm-6qUExZyaW3BdzwfU6ZndAQe1-l6RBsy56A16KqEA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzAxLzEzLzE5LzY4/LzM2MF9GXzExMzE5/Njg4Ml80U0lvWVZx/Z2tKbUVFRDlEaXpT/T0tFZnA1alFDd2pM/ci5qcGc);
+    height: 200px;
+    width: 100%;
+
+}
+
+.banner-page h1{
+    color: white;
+    font-weight: bold;
+}
